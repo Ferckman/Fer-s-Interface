@@ -29,13 +29,13 @@ function startJarvis() {
   
   typer.type({
     element: hudTitle,
-    text: "Conexión establecida. Bienvenido al núcleo de operaciones.",
+    text: "Connection established. Welcome to the operations hub.",
     speed: 40,
     onFinish: () => {
       setTimeout(() => {
         typer.type({
           element: hudSubtitle,
-          text: "Soy tu asistente digital. Desde aquí puedes acceder a mis proyectos, juegos y apps móviles.",
+          text: "I am your digital assistant. From here you can access my projects, games and mobile apps.",
           speed: 25,
           onFinish: () => {
             hudButtons.style.display = "block";

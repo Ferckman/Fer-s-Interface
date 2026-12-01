@@ -1,0 +1,37 @@
+.awards-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.awards-gallery figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.awards-gallery img {
+  width: 100%;
+  height: 180px; /* Ajusta la altura según el tamaño de tu tarjeta */
+  object-fit: cover; /* Recorta sin deformar la foto */
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.15); /* Sutil borde estilo interfaz tech */
+}
+
+.awards-gallery figcaption {
+  font-size: 0.78rem;
+  opacity: 0.85;
+  margin-top: 6px;
+  text-align: center;
+}
+
+/* En móviles se ponen una debajo de otra */
+@media (max-width: 600px) {
+  .awards-gallery {
+    grid-template-columns: 1fr;
+  }
+  .awards-gallery img {
+    height: 220px;
+  }
+}
